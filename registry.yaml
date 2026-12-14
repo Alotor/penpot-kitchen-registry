@@ -5,6 +5,10 @@
 # path:       the experiment's folder in that repository (optional: the
 #             whole repository); several experiments can share one
 # commit:     the pinned commit
+#
+# While working on an experiment, an entry can read a folder on disk
+# instead: `local: ../penpot-experiments/<id>`, relative to this file.
+# Release builds leave local entries out, so never push one.
 
 experiments:
   - id: viewer-board-link
