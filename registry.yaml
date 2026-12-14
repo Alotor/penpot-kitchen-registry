@@ -1,20 +1,21 @@
 # Experiments installed in the Penpot Kitchen build, in order: the order
 # decides how overrides of the same form chain.
 #
-# path:   the experiment's repository, relative to this file
-# folder: the experiment's folder in that repository
-# commit: the pinned commit, or working-tree while developing
+# repository: the experiment's git repository URL
+# path:       the experiment's folder in that repository (optional: the
+#             whole repository); several experiments can share one
+# commit:     the pinned commit
 
 experiments:
   - id: viewer-board-link
-    path: ../penpot-experiments
-    folder: viewer-board-link
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: viewer-board-link
     commit: 517e591ef1651524904b4ba94255e17e7daac4bd
   - id: double-click-shape
-    path: ../penpot-experiments
-    folder: double-click-shape
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: double-click-shape
     commit: 517e591ef1651524904b4ba94255e17e7daac4bd
   - id: file-sort
-    path: ../penpot-experiments
-    folder: file-sort
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: file-sort
     commit: 517e591ef1651524904b4ba94255e17e7daac4bd
