@@ -47,3 +47,23 @@ experiments:
     repository: https://github.com/Alotor/penpot-experiments.git
     path: sticky-layers
     commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: round-joins
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: round-joins
+    commit: 83f4cba9c9d66d0e5d5cac22133c7a5c08c53b59
+  - id: skew
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: skew
+    commit: 83f4cba9c9d66d0e5d5cac22133c7a5c08c53b59
+  - id: mask-modes
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: mask-modes
+    commit: 83f4cba9c9d66d0e5d5cac22133c7a5c08c53b59
+  - id: text-on-path
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: text-on-path
+    commit: 83f4cba9c9d66d0e5d5cac22133c7a5c08c53b59
+  - id: tilt
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: tilt
+    commit: 83f4cba9c9d66d0e5d5cac22133c7a5c08c53b59
