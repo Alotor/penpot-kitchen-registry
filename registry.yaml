@@ -23,3 +23,27 @@ experiments:
     repository: https://github.com/Alotor/penpot-experiments.git
     path: file-sort
     commit: 517e591ef1651524904b4ba94255e17e7daac4bd
+  - id: shape-notes
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: shape-notes
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: notes-list
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: notes-list
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: layer-bookmarks
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: layer-bookmarks
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: text-marks
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: text-marks
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: offset-lines
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: offset-lines
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
+  - id: sticky-layers
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: sticky-layers
+    commit: cadd03f143bb8b849b805d3bdc7d4c70cb52a9cc
