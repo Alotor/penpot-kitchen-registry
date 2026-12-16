@@ -14,72 +14,88 @@ experiments:
   - id: viewer-board-link
     repository: https://github.com/Alotor/penpot-experiments.git
     path: viewer-board-link
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: double-click-shape
     repository: https://github.com/Alotor/penpot-experiments.git
     path: double-click-shape
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: file-sort
     repository: https://github.com/Alotor/penpot-experiments.git
     path: file-sort
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: shape-notes
     repository: https://github.com/Alotor/penpot-experiments.git
     path: shape-notes
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: notes-list
     repository: https://github.com/Alotor/penpot-experiments.git
     path: notes-list
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: layer-bookmarks
     repository: https://github.com/Alotor/penpot-experiments.git
     path: layer-bookmarks
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: text-marks
     repository: https://github.com/Alotor/penpot-experiments.git
     path: text-marks
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: offset-lines
     repository: https://github.com/Alotor/penpot-experiments.git
     path: offset-lines
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: sticky-layers
     repository: https://github.com/Alotor/penpot-experiments.git
     path: sticky-layers
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: round-joins
     repository: https://github.com/Alotor/penpot-experiments.git
     path: round-joins
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: skew
     repository: https://github.com/Alotor/penpot-experiments.git
     path: skew
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: mask-modes
     repository: https://github.com/Alotor/penpot-experiments.git
     path: mask-modes
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: text-on-path
     repository: https://github.com/Alotor/penpot-experiments.git
     path: text-on-path
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: tilt
     repository: https://github.com/Alotor/penpot-experiments.git
     path: tilt
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: star
     repository: https://github.com/Alotor/penpot-experiments.git
     path: star
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: shadow-presets
     repository: https://github.com/Alotor/penpot-experiments.git
     path: shadow-presets
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: motion-styles
     repository: https://github.com/Alotor/penpot-experiments.git
     path: motion-styles
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
   - id: image-only-fills
     repository: https://github.com/Alotor/penpot-experiments.git
     path: image-only-fills
-    commit: f6e18798619ff8ed5f3330f59873a32b34a4b7e9
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
+  - id: comment-labels
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: comment-labels
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
+  - id: comment-reactions
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: comment-reactions
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
+  - id: avif-import
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: avif-import
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
+  - id: notes-in-plugins
+    repository: https://github.com/Alotor/penpot-experiments.git
+    path: notes-in-plugins
+    commit: bd74c6751c3261eb7004010b0cae399368b735d2
